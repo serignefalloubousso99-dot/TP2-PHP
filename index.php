@@ -12,7 +12,7 @@
     <p class="sous-titre">Entrez vos identifiants pour accéder au site</p>
 
     <?php
-    // Afficher un message d'erreur si on revient depuis verifAuthent.php
+    // Afficher un message d'erreur 
     if (isset($_GET['erreur']) && $_GET['erreur'] == '1') {
         echo '<div class="erreur-msg">Login ou mot de passe incorrect. Veuillez réessayer.</div>';
     }

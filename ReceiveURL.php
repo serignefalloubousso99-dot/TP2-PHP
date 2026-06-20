@@ -51,7 +51,7 @@
         echo '</div>';
 
     } else {
-        // Cas où certains paramètres manquent dans l'URL
+        // si certains paramètres manquent dans l'URL
         echo '<div class="message-erreur">';
         echo '<strong>Erreur :</strong> Aucune donnée reçue ou données incomplètes.<br>';
         echo 'Veuillez utiliser le lien de la page SendURL.php.';

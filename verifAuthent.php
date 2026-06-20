@@ -5,7 +5,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $login = $_POST['login'];
     $mdp   = $_POST['mdp'];
 
-    // Identifiants corrects définis ici
+    // Identifiants corrects 
     $login_correct = "Iraida";
     $mdp_correct   = "Samba";
 

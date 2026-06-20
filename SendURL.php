@@ -22,7 +22,7 @@
 <div class="page-simple">
     <h1>Page d'envoi de données par URL</h1>
 
-    <!-- Lien 1 : envoyer les infos d'un ami vers ReceiveURL.php -->
+    <!-- envoyer les infos d'un ami vers ReceiveURL.php -->
     <div class="bloc-lien">
         <h2>Lien 1 : Envoyer les informations de mon ami</h2>
         <p>Ce lien envoie le nom, prénom et sexe d'un ami à la page de réception.</p>
@@ -31,7 +31,7 @@
         </a>
     </div>
 
-    <!-- Lien 2 : envoyer mes propres infos vers SendURL.php (cette même page) -->
+    <!--  envoyer mes propres infos vers SendURL.php  -->
     <div class="bloc-lien">
         <h2>Lien 2 : Envoyer mes propres informations à cette page</h2>
         <p>Ce lien envoie mon nom, prénom et sexe à cette même page.</p>
